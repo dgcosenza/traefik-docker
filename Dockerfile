@@ -29,6 +29,8 @@ RUN set -eux; \
     printf '%s  /tmp/traefik.src.tar.gz\n' "${TRAEFIK_SHA256}" | sha256sum -c -; \
     tar -xzf /tmp/traefik.src.tar.gz -C /src; \
     rm -f /tmp/traefik.src.tar.gz; \
+    go get golang.org/x/net@latest golang.org/x/crypto@latest golang.org/x/sys@latest; \
+    go mod tidy; \
     CGO_ENABLED=0 GOOS="${TARGETOS}" GOARCH="${TARGETARCH}" \
         go build -trimpath \
         -ldflags="-s -w -X github.com/traefik/traefik/v3/pkg/version.Version=${TRAEFIK_VERSION} -X github.com/traefik/traefik/v3/pkg/version.Codename=cheddar" \
