@@ -1,0 +1,17 @@
+api:
+  dashboard: false
+  insecure: false
+
+ping:
+  entryPoint: traefik
+
+entryPoints:
+  web:
+    address: ":8000"
+  traefik:
+    address: ":8080"
+
+providers:
+  file:
+    directory: /etc/traefik/dynamic
+    watch: true
