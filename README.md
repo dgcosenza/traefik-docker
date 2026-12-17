@@ -58,14 +58,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 97.4 MB, arm64: 91.5 MB` |
-| Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/traefik@sha256:a73a41b1d1daac4892054c0d3c1a8610d13eff7eeae256f730d6b793437da01d` |
-| GHCR mirror | `ghcr.io/dgcosenza/traefik@sha256:a73a41b1d1daac4892054c0d3c1a8610d13eff7eeae256f730d6b793437da01d` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/traefik@sha256:a73a41b1d1daac4892054c0d3c1a8610d13eff7eeae256f730d6b793437da01d` |
+| Last verified build (UTC) | `2026-12-17` |
+| Published multi-arch digest | `dgcosenza/traefik@sha256:202dfb9da08e5eb40dd804e0b6e2c832209d86e7cd84f14e23f1beea8b218512` |
+| GHCR mirror | `ghcr.io/dgcosenza/traefik@sha256:202dfb9da08e5eb40dd804e0b6e2c832209d86e7cd84f14e23f1beea8b218512` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/traefik@sha256:202dfb9da08e5eb40dd804e0b6e2c832209d86e7cd84f14e23f1beea8b218512` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (15 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408` (+5 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642` (+6 more in CI artifacts).
 <!-- versions:end -->
 
 ---
