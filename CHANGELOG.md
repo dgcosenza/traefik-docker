@@ -4,6 +4,20 @@ All notable changes to `dgcosenza/traefik` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [3.8.3] - 2026-12-18
+
+### Automated Daily Build
+- Verified components: Traefik `3.8.3`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - **Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v3.8/migrate/v3/#v383).
+  - **CVE fixed:**
+  - Advisory [GHSA-7vpc-68c2-vjw4](https://github.com/traefik/traefik/security/advisories/GHSA-7vpc-68c2-vjw4)
+  - Advisory [GHSA-h7j7-gm2j-mq6j](https://github.com/traefik/traefik/security/advisories/GHSA-h7j7-gm2j-mq6j)
+  - Advisory [GHSA-jh7r-pf92-7jp8](https://github.com/traefik/traefik/security/advisories/GHSA-jh7r-pf92-7jp8)
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (16 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/traefik@sha256:be3d4c0978ccb90fe5a7d6142689635c716ea29a62f9e847b934df7311b93abf` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [3.8.2] - 2026-12-17
 
 ### Automated Daily Build
