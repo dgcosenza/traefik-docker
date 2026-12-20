@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/traefik` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [3.8.3] - 2026-12-20
+
+### Automated Daily Build
+- Verified components: Traefik `3.8.3`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (18 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/traefik@sha256:7fc5e787507e200fd4722a030c85c5a3e6fe858101eedb589b61a00cc968c6aa` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [3.8.3] - 2026-12-19
 
 ### Automated Daily Build
