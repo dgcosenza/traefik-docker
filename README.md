@@ -60,10 +60,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 97.4 MB, arm64: 91.5 MB` |
-| Last verified build (UTC) | `2026-12-20` |
-| Published multi-arch digest | `dgcosenza/traefik@sha256:7fc5e787507e200fd4722a030c85c5a3e6fe858101eedb589b61a00cc968c6aa` |
-| GHCR mirror | `ghcr.io/dgcosenza/traefik@sha256:7fc5e787507e200fd4722a030c85c5a3e6fe858101eedb589b61a00cc968c6aa` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/traefik@sha256:7fc5e787507e200fd4722a030c85c5a3e6fe858101eedb589b61a00cc968c6aa` |
+| Last verified build (UTC) | `2026-12-21` |
+| Published multi-arch digest | `dgcosenza/traefik@sha256:3e61a2c23f630d8fddb9a6e6b6bef24bf1bfe79796faab7ca8195e4c30c261d0` |
+| GHCR mirror | `ghcr.io/dgcosenza/traefik@sha256:3e61a2c23f630d8fddb9a6e6b6bef24bf1bfe79796faab7ca8195e4c30c261d0` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/traefik@sha256:3e61a2c23f630d8fddb9a6e6b6bef24bf1bfe79796faab7ca8195e4c30c261d0` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (18 upstream-unfixed) |
 
