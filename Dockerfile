@@ -29,7 +29,10 @@ RUN set -eux; \
     printf '%s  /tmp/traefik.src.tar.gz\n' "${TRAEFIK_SHA256}" | sha256sum -c -; \
     tar -xzf /tmp/traefik.src.tar.gz -C /src; \
     rm -f /tmp/traefik.src.tar.gz; \
-    go get golang.org/x/net@latest golang.org/x/crypto@latest golang.org/x/sys@latest; \
+    go get \
+        golang.org/x/net@v0.65.0 \
+        golang.org/x/crypto@v0.62.0 \
+        golang.org/x/sys@v0.51.0; \
     go mod tidy; \
     CGO_ENABLED=0 GOOS="${TARGETOS}" GOARCH="${TARGETARCH}" \
         go build -trimpath \
