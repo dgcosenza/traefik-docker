@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Web & Reverse Proxy):** Cloud-native edge router and dynamic reverse proxy (Traefik v3) that auto-discovers Docker and Kubernetes services, routes HTTP/TCP traffic, and provisions automatic TLS.
+
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Traefik v3 OSS](https://traefik.io/traefik/) compiled from official source tarballs with embedded WebUI assets. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/traefik`](https://hub.docker.com/r/dgcosenza/traefik)
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/traefik`), **G
 | `3` | Moving | Latest verified Traefik v3 build. |
 | `latest` | Moving | Latest verified Traefik build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -196,5 +198,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/traefik-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (Traefik):** `MIT` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/traefik-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/traefik/traefik/blob/master/LICENSE.md).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/traefik-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (Traefik):** `MIT` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/traefik-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/traefik/traefik/blob/master/LICENSE.md).
