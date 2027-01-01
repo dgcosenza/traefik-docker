@@ -1,1 +1,1 @@
-Hardened multi-arch Traefik v3 OSS reverse proxy compiled from source on Debian 13 (0 CVEs).
+Traefik v3 dynamic edge router & reverse proxy with auto TLS. Rootless Debian 13, 0 fixable CVEs.
